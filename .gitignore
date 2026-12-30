@@ -1,0 +1,25 @@
+# Node / Vite
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android Studio / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.externalNativeBuild/
+.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+app/build/
+app/release/

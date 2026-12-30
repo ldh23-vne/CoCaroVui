@@ -1,0 +1,6 @@
+{
+  "name": "CARO MASTER",
+  "description": "Trò chơi Caro 15×15 hiện đại trên Android (Kotlin & Jetpack Compose) kèm bản trải nghiệm trực quan trên web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
