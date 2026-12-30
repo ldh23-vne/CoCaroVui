@@ -92,7 +92,9 @@ CARO-MASTER/
 
 ## 8. Ảnh minh họa ứng dụng
 
-*(Chờ bổ sung ảnh chụp màn hình thực tế sau khi biên dịch và chạy ứng dụng trên thiết bị Android trong thư mục `images/`.)*
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8443b65e-f989-43bd-9b55-a19b42c5c4d1" />
+
+
 
 ## 9. Thông tin tác giả
 
