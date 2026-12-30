@@ -101,20 +101,31 @@ Chạy máy ảo
 
 
 - Danh sách cần kiểm tra trên Emulator:
-  
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/93b6a21b-56ab-4924-98e2-48d4e6f3b7d4" />
+
   - Màn hình chào chuyển mượt sang Menu chính.
 
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/34d4a505-f508-4f8f-9864-46c7e624d8b9" />
 
   - Chế độ Hai người chơi và Chơi với máy (AI dễ).
 
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/41941882-33e4-4097-a37f-01f205645234" />
+
    - Đánh quân X/O trên bàn cờ 15 × 15, không đánh đè ô đã có quân, đánh dấu nước đi cuối.
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/7a32b7f1-bfb4-4d78-add7-2a9551f7025c" />
 
    - Phát hiện thắng theo 4 hướng (ngang, dọc, chéo chính, chéo phụ) và trạng thái hòa.
 
 
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f48ccbe1-914a-4c95-af69-b825c705fe6e" />
+
    - Nút chơi lại, tạm dừng, về Menu.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/dbb812ab-eac7-43c9-80eb-3d6cbcb31cef" />
 
 
    - Lưu trữ thống kê sau khi thoát và mở lại ứng dụng.
